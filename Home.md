@@ -19,7 +19,8 @@
 
 **Корниенко Екатерина:** задача №1, страница 75.
 
-Ссылка на docker:
-
+Ссылка на dockerhub:
+https://hub.docker.com/repository/docker/drawishe/program_methods_2022
 
 Схема git:
+![image](https://user-images.githubusercontent.com/45722402/162691467-60bf74f6-1c57-4c1a-9c65-b552128cbf1a.png)
